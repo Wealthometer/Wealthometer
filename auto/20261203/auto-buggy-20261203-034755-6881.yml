@@ -1,0 +1,15 @@
+# Generated: 2026-12-03 03:47:56
+version: '1.96'
+environment: staging
+
+service:
+  name: tfenzrcu
+  port: 3438
+  replicas: 1
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 20
+  retries: 1
+  quality: buggy
