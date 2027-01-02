@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1b1847,55:2b2770,100:1b1847&height=210&section=header&text=Wealthometer&fontSize=68&fontColor=ffc72c&animation=fadeIn&fontAlignY=38&desc=Backend-heavy%20full-stack%20developer%20%E2%80%A2%20Lagos%2C%20Nigeria&descAlignY=60&descSize=18&descColor=fff9e8" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1000&color=FFC72C&center=true&vCenter=true&width=900&lines=I+build+APIs+that+scale;Servers+in+C+and+Rust;Android+and+Windows+apps+you+can+install;My+own+programming+language%3A+Ometer;Dev+tools+on+npm%3A+DevDoctor)](https://wealthometer-portfolio.vercel.app/)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&pause=1000&color=FFC72C&center=true&vCenter=true&width=900&lines=I+build+APIs+that+scale;Servers+in+C+and+Rust;Android+and+Windows+apps+you+can+install;My+own+programming+language%3A+Ometer;Dev+tools+on+npm%3A+DevDoctor+and+plaincode)](https://wealthometer-portfolio.vercel.app/)
 
 <a href="https://wealthometer-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Board_the_danfo-ffc72c?style=for-the-badge&labelColor=1b1847" /></a>
 <a href="https://wealthometer-apps.vercel.app/"><img src="https://img.shields.io/badge/My_apps-Download-7ee0b5?style=for-the-badge&labelColor=1b1847" /></a>
@@ -18,7 +18,7 @@
 
 Also known as **Wealthometer**. I'm a full-stack developer in Lagos who leans towards the back end: APIs, auth, payments, real-time systems and the infrastructure under them.
 
-I learn by building the thing itself. That's how I ended up writing **Ometer**, a programming language with its own compiler and VM, **FlowCSS**, a CSS framework, and **DevDoctor**, a pre-production check-up for JavaScript and TypeScript repos. It's also why this profile has servers in C next to GSAP landing pages.
+I learn by building the thing itself. That's how I ended up writing **Ometer**, a programming language with its own compiler and VM, **FlowCSS**, a CSS framework, **DevDoctor**, a pre-production check-up for JavaScript and TypeScript repos, and **plaincode**, which cleans AI-style clutter out of code. It's also why this profile has servers in C next to GSAP landing pages.
 
 - 💼 Most recently: Backend Developer at **Lincoln City Property** (May – Oct 2026), a mobile banking app for a microfinance business
 - 🏦 Built the **Dangote Refinery IPO** subscription platform at SCM Capital: **₦1.6bn** in applications from **1,500+** investors
@@ -29,7 +29,27 @@ I learn by building the thing itself. That's how I ended up writing **Ometer**, 
 
 ---
 
-## 🩺 New: DevDoctor
+## 🧹 New: plaincode
+
+<a href="https://www.npmjs.com/package/plaincode"><img src="https://img.shields.io/npm/v/plaincode?style=flat-square&color=ffc72c&labelColor=1b1847&label=npm" /></a>
+<a href="https://www.npmjs.com/package/plaincode"><img src="https://img.shields.io/npm/dm/plaincode?style=flat-square&color=7ee0b5&labelColor=1b1847" /></a>
+
+**Find the AI-style clutter in your code.** plaincode scores each file from 0 to 100 and points to the lines behind the score: divider banners, "Step 1" comments, comments that repeat the code, catch blocks that only log, and more. The score measures style, not who wrote the code.
+
+```bash
+npm i plaincode
+npx plaincode scan .
+npx plaincode fix .          # preview safe comment cleanup
+npx plaincode fix . --write  # apply it
+```
+
+Parses and fixes **JavaScript, TypeScript, Java, Python and Rust**. Go, C#, PHP, Kotlin, Swift and others are scan-only. An optional `--ai` rewrite uses your own Gemini key.
+
+[npm](https://www.npmjs.com/package/plaincode)
+
+---
+
+## 🩺 DevDoctor
 
 <a href="https://www.npmjs.com/package/@wealthometer/devdoctor"><img src="https://img.shields.io/npm/v/@wealthometer/devdoctor?style=flat-square&color=ffc72c&labelColor=1b1847&label=npm" /></a>
 <a href="https://www.npmjs.com/package/@wealthometer/devdoctor"><img src="https://img.shields.io/npm/dm/@wealthometer/devdoctor?style=flat-square&color=7ee0b5&labelColor=1b1847" /></a>
